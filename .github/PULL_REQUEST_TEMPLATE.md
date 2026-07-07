@@ -1,31 +1,54 @@
-## 📄 Description
+## 🧩 Description
 
-<!-- Provide a clear and concise description of the changes in this PR. -->
+<!-- Provide a clear and concise description of what this PR does. 
+     Example: Adds login validation, fixes footer layout, updates README, etc. -->
 
-## 🧩 Related Issue
+---
 
-<!-- Link the issue this PR addresses -->
-Closes #[Issue Number]
+## ✅ Type of Change
 
-## 📸 Evidence
+<!-- Please delete options that are not relevant -->
 
-<!-- Show proof of the implementation working (e.g., screenshots, test logs, contracts deployed, etc.) -->
-- [ ] Added unit tests
-- [ ] Manual testing steps
-- [ ] Other evidence (logs/screenshots/etc)
+- [ ] 🐞 Bug fix (non-breaking change which fixes an issue)
+- [ ] 🚀 New feature (non-breaking change which adds functionality)
+- [ ] 💥 Breaking change (fix or feature that would cause existing functionality to not work as expected)
+- [ ] 🧹 Code refactor / cleanup
+- [ ] 🧪 Tests
+- [ ] 📝 Documentation update
 
-## ✅ TODOs
+---
 
-<!-- List any pending items related to this PR or anything for the reviewer to know -->
-- [ ] Code review
-- [ ] Final test cases
-- [ ] Documentation (if needed)
-- [ ] Deployment plan (if needed)
+## 🔗 Related Issue
 
-## 🔍 Checklist before merging
+<!-- Example: Closes #123 -->
+Closes #
 
-- [ ] My code follows the style guidelines of this project
-- [ ] I have performed a self-review of my code
-- [ ] I have commented my code where necessary
-- [ ] I have made corresponding changes to the documentation
-- [ ] My changes generate no new warnings or errors
+---
+
+## 🧠 How Has This Been Tested?
+
+<!-- Describe how you tested your changes and what steps reviewers can follow to verify. -->
+- [ ] Tested locally
+- [ ] Verified UI/UX changes
+- [ ] Checked API responses
+- [ ] Other (specify):
+
+---
+
+## 📸 Screenshots (if applicable)
+
+<!-- Add screenshots/gifs to help explain your changes visually -->
+
+---
+
+## 🧑‍💻 Checklist
+
+- [ ] My code follows the project’s coding style.
+- [ ] I’ve added tests or examples if necessary.
+- [ ] Documentation has been updated if required.
+
+---
+
+## 💬 Additional Notes
+
+<!-- Add any other relevant information or context here -->

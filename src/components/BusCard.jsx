@@ -35,8 +35,10 @@ function BusCard({ isHindi = false }) {
       transition={{ delay: 0.3, duration: 0.8 }}
     >
       {/* Bus Details */}
-      <div className="border-b pb-4">
-        <h1 className="text-2xl font-bold text-gray-800">{busName}</h1>
+      <div className="border-b pb-4 dark:bg-gray-950 dark:text-white">
+        <h1 className="text-2xl font-bold text-gray-800" aria-label={`Bus name: ${busName}`}>
+          {busName}
+        </h1>
         <p className="text-sm text-gray-600">Bus Number: {busNumber}</p>
         <p className="mt-2 text-gray-700">
           <strong>From:</strong> {from} <span className="mx-2">&rarr;</span> <strong>To:</strong> {to}
@@ -47,7 +49,7 @@ function BusCard({ isHindi = false }) {
       </div>
 
       {/* Passenger Details */}
-      <div className="my-4 text-black">
+      <div className="my-4 text-black dark:bg-gray-950 dark:text-white">
         <h2 className="text-xl font-semibold text-gray-800 mb-2">Passenger Details</h2>
         {passengers && passengers.length > 0 ? (
           <div className="space-y-2">
@@ -75,22 +77,22 @@ function BusCard({ isHindi = false }) {
 
       {/* Fare Summary */}
       <div className="my-4">
-        <h2 className="text-xl font-semibold text-gray-800 mb-2">Fare Summary</h2>
+        <h2 className="text-xl font-semibold text-gray-800 mb-2 dark:bg-gray-950 dark:text-white">Fare Summary</h2>
         <div className="space-y-1">
-          <p className="text-gray-800">
+          <p className="text-gray-800" aria-label={`Base fare: ${baseFare} rupees`}>
             <strong>Base Fare:</strong> ₹{baseFare}
           </p>
-          <p className="text-gray-800">
+          <p className="text-gray-800" aria-label={`Tax amount: ${tax.toFixed(2)} rupees`}>
             <strong>Tax (18%):</strong> ₹{tax.toFixed(2)}
           </p>
-          <p className="text-gray-800 text-xl font-bold">
+          <p className="text-gray-800 text-xl font-bold" aria-label={`Total fare: ${totalFare.toFixed(2)} rupees`}>
             <strong>Total Fare:</strong> ₹{totalFare.toFixed(2)}
           </p>
         </div>
       </div>
 
       {/* Contact Information */}
-      <div className="my-4 border-t pt-4">
+      <div className="my-4 border-t pt-4 dark:bg-gray-950 dark:text-white">
         <h2 className="text-xl font-semibold text-gray-800 mb-2">Contact Information</h2>
         <p className="text-gray-800">
           <strong>Phone:</strong> {contactInfo.phone}
@@ -105,6 +107,7 @@ function BusCard({ isHindi = false }) {
         <motion.button
           whileHover={{ scale: 1.05 }}
           className="px-6 py-3 bg-blue-600 text-white rounded-full focus:outline-none"
+          aria-label="Confirm and download bus ticket"
         >
           Confirm Ticket
         </motion.button>
